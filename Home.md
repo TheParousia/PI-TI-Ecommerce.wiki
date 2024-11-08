@@ -2,6 +2,8 @@ Bem vindo ao PI da turma de Técnico em Informática
 
 Orientações para os alunos
 
+APÓS ENVIAR SUA ALTERAÇÃO NA BRANCH ESPECIFICA E ESSA BRANCH TER SOFRIDO PULL REQUEST, SIGA OS PASSO ABAIXO.
+
 Para acessar o servidor de produção e baixar a nova versão do sistema você deverá seguir os seguintes passos
 
 1- Acesse o servidor de produção via ssh:
@@ -28,5 +30,5 @@ git pull origin main
 5- Reinicie o serviço do servidor web:
 
 ```sh
-systmctl restart gunicorn
+systemctl restart gunicorn
 ```

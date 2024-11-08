@@ -25,4 +25,8 @@ cd www
 git pull origin main
 ```
 
-5- Reinicie o serviço do servidor web rodando 
+5- Reinicie o serviço do servidor web:
+
+```sh
+systmctl restart gunicorn
+```
